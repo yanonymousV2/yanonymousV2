@@ -24,18 +24,13 @@ Yooo!! Yeshasvi here! Previous account [@yanonymous](https://github.com/yanonymo
 Someone who is deeply in love with Coding
 
   * 🔭 Currently working on some cool stuff (_"COOL"_)
-  * 🌱 Learning Networking and Cybersec 
+  * 🌱 Learning Secure coding practices and lot of different languages
   * 💬 Trying to find my way into Opensource world
   * 😄 Technology excites me!
   * ⚡ Here's a programming pun for ya :)
       * Why did programmer quit his job?
       * He was not getting _ARRAYS_
 
-### Github Stats
-
-![](https://github-readme-stats.vercel.app/api?username=yanonymousV2&theme=dark&show_icons=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yanonymousV2&theme=dark&layout=compact)
 
 <p align="center">
       <img src="cpp.svg" alt="cpp" width="60" height="60"/>
