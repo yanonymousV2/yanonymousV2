@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Yeshasvi - secure coding, C++, Python, open source">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="1" stop-color="#2a2150"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#7aa2f7" stroke-opacity="0.12">
+    <circle cx="790" cy="40" r="90"/>
+    <circle cx="790" cy="40" r="140"/>
+    <circle cx="790" cy="40" r="190"/>
+  </g>
+  <text x="48" y="62" font-family="Menlo, Consolas, monospace" font-size="16" fill="#9ece6a">$ whoami</text>
+  <text x="48" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#accent)">Yeshasvi</text>
+  <text x="50" y="164" font-family="Menlo, Consolas, monospace" font-size="18" fill="#c0caf5">secure coding  |  C++  |  Python  |  open source</text>
+  <rect x="50" y="184" width="120" height="4" rx="2" fill="url(#accent)"/>
+</svg>
