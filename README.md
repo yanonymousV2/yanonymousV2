@@ -31,6 +31,11 @@ Someone who is deeply in love with Coding.
       <img src="assets/mysql-ar21.svg" alt="MySQL" height="55"/>
 </p>
 
+### Find Me
+
+  * 💼 [LinkedIn](https://www.linkedin.com/in/yeshasvi-00215b191/)
+  * 🌐 [Portfolio](https://yanonymousv2.github.io/yeshasvi/)
+
 ### GitHub Stats
 
 <p align="center">
