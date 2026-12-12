@@ -1,43 +1,39 @@
 # Hi There!! 👋
 
-<!--
-**yanonymous/yanonymous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 ### About Me
 
-<img align="right" width="360" height="278" src="https://user-images.githubusercontent.com/31380824/120925945-81fd9200-c6f8-11eb-9767-ba8d947512b5.jpg">
+<img align="right" width="360" src="assets/profile.jpg" alt="Profile picture">
 
-Yooo!! Yeshasvi here! Previous account [@yanonymous](https://github.com/yanonymous) got locked out so here's new one!
+Yooo!! Yeshasvi here! Previous account [@yanonymous](https://github.com/yanonymous) got locked out so here's the new one!
 
-Someone who is deeply in love with Coding
+Someone who is deeply in love with Coding.
 
-  * 🔭 Currently working on some cool stuff (_"COOL"_)
-  * 🌱 Learning Secure coding practices and lot of different languages
-  * 💬 Trying to find my way into Opensource world
+  * 🌱 Learning secure coding practices and a lot of different languages
+  * 💬 Trying to find my way into the open-source world
   * 😄 Technology excites me!
   * ⚡ Here's a programming pun for ya :)
-      * Why did programmer quit his job?
+      * Why did the programmer quit his job?
       * He was not getting _ARRAYS_
 
+### Interests
+
+  * 🔐 **Secure coding**: writing software that holds up against real-world misuse
+  * 🌍 **Open source**: looking for projects to contribute to and learn from
+
+### Tech I Use
 
 <p align="center">
-      <img src="cpp.svg" alt="cpp" width="60" height="60"/>
-      <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="85" height="70"/> 
-      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="GIT" width="55" height="55"/> 
-      <img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" alt="IPYNB" width="55" height="55"/> 
-      <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="55" height="55"/> 
-      <img src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" alt="mysql" width="110" height="75"/> 
+      <img src="assets/cpp.svg" alt="C++" height="55"/>
+      <img src="assets/python-icon.svg" alt="Python" height="55"/>
+      <img src="assets/docker-icon.svg" alt="Docker" height="55"/>
+      <img src="assets/git-scm-icon.svg" alt="Git" height="55"/>
+      <img src="assets/microsoft_azure-icon.svg" alt="Azure" height="55"/>
+      <img src="assets/mysql-ar21.svg" alt="MySQL" height="55"/>
+</p>
+
+### GitHub Stats
+
+<p align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=yanonymousV2&show_icons=true" alt="GitHub stats" height="150"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanonymousV2&layout=compact" alt="Top languages" height="150"/>
 </p>
